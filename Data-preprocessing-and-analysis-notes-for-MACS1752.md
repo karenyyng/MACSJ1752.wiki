@@ -1,4 +1,4 @@
-# Preprocessing of Subaru FITS image 
+# 1 Preprocessing of Subaru FITS RGB images 
 
 ## Prerequisites
 * `FTOOLS` - install `FTOOLS` from the source code of
@@ -19,8 +19,9 @@ $ ftcopy  # but you can start ftcopy from the commandline
 $ fhelp ftcopy  # if you need help 
 ```
 
-
-
+# find the center of the Subaru field of view (FoV)
+* cut out 15 arcmin radius circle from the center [von der Linden](arxiv.org/abs/1208.0597v2)
+* center of the FoV can be found in one of the `.ope` files
 
 
  
